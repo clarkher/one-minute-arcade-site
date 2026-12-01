@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "games": [
+    { "id": "one-to-25",   "enabled": true, "order": 1, "isNew": true },
+    { "id": "color-trick", "enabled": true, "order": 2, "isNew": true }
+  ]
+}
