@@ -5,12 +5,30 @@
       "id": "one-to-25",
       "enabled": true,
       "order": 1,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "color-trick",
       "enabled": true,
       "order": 2,
+      "isNew": false
+    },
+    {
+      "id": "tile-match",
+      "enabled": true,
+      "order": 3,
+      "isNew": true
+    },
+    {
+      "id": "tree-plant",
+      "enabled": true,
+      "order": 4,
+      "isNew": true
+    },
+    {
+      "id": "memory-flip",
+      "enabled": true,
+      "order": 5,
       "isNew": true
     }
   ]
