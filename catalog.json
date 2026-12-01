@@ -9,7 +9,7 @@
     },
     {
       "id": "color-trick",
-      "enabled": false,
+      "enabled": true,
       "order": 2,
       "isNew": true
     }
