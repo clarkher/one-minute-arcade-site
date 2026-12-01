@@ -30,6 +30,18 @@
       "enabled": true,
       "order": 5,
       "isNew": true
+    },
+    {
+      "id": "stack-tower",
+      "enabled": true,
+      "order": 6,
+      "isNew": true
+    },
+    {
+      "id": "mini-sudoku",
+      "enabled": true,
+      "order": 7,
+      "isNew": true
     }
   ]
 }
