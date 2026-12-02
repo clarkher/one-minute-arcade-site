@@ -2,46 +2,88 @@
   "schema": 1,
   "games": [
     {
-      "id": "one-to-25",
+      "id": "stack-tower",
       "enabled": true,
       "order": 1,
-      "isNew": false
+      "isNew": false,
+      "free": true
     },
     {
-      "id": "color-trick",
+      "id": "memory-flip",
       "enabled": true,
       "order": 2,
-      "isNew": false
+      "isNew": false,
+      "free": true
     },
     {
       "id": "tile-match",
       "enabled": true,
       "order": 3,
-      "isNew": true
+      "isNew": false,
+      "free": true
+    },
+    {
+      "id": "color-trick",
+      "enabled": true,
+      "order": 4,
+      "isNew": false,
+      "free": true
+    },
+    {
+      "id": "one-to-25",
+      "enabled": true,
+      "order": 5,
+      "isNew": false,
+      "free": true
+    },
+    {
+      "id": "archery-ten",
+      "enabled": true,
+      "order": 6,
+      "isNew": true,
+      "free": false
+    },
+    {
+      "id": "drop-merge",
+      "enabled": true,
+      "order": 7,
+      "isNew": true,
+      "free": false
+    },
+    {
+      "id": "five-lines",
+      "enabled": true,
+      "order": 8,
+      "isNew": true,
+      "free": false
+    },
+    {
+      "id": "idiom-guess",
+      "enabled": true,
+      "order": 9,
+      "isNew": true,
+      "free": false
     },
     {
       "id": "tree-plant",
       "enabled": true,
-      "order": 4,
-      "isNew": true
-    },
-    {
-      "id": "memory-flip",
-      "enabled": true,
-      "order": 5,
-      "isNew": true
-    },
-    {
-      "id": "stack-tower",
-      "enabled": true,
-      "order": 6,
-      "isNew": true
+      "order": 10,
+      "isNew": false,
+      "free": false
     },
     {
       "id": "mini-sudoku",
       "enabled": true,
-      "order": 7,
-      "isNew": true
+      "order": 11,
+      "isNew": false,
+      "free": false
+    },
+    {
+      "id": "timed-solitaire",
+      "enabled": true,
+      "order": 12,
+      "isNew": true,
+      "free": false
     }
   ]
 }
