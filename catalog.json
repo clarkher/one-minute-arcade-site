@@ -40,49 +40,105 @@
       "id": "archery-ten",
       "enabled": true,
       "order": 6,
-      "isNew": true,
+      "isNew": false,
       "free": false
     },
     {
-      "id": "drop-merge",
+      "id": "block-stack",
       "enabled": true,
       "order": 7,
       "isNew": true,
       "free": false
     },
     {
-      "id": "five-lines",
+      "id": "odd-color",
       "enabled": true,
       "order": 8,
       "isNew": true,
       "free": false
     },
     {
-      "id": "idiom-guess",
+      "id": "follow-lights",
       "enabled": true,
       "order": 9,
       "isNew": true,
       "free": false
     },
     {
-      "id": "tree-plant",
+      "id": "slide-puzzle",
       "enabled": true,
       "order": 10,
+      "isNew": true,
+      "free": false
+    },
+    {
+      "id": "mini-mines",
+      "enabled": true,
+      "order": 11,
+      "isNew": true,
+      "free": false
+    },
+    {
+      "id": "mental-math",
+      "enabled": true,
+      "order": 12,
+      "isNew": true,
+      "free": false
+    },
+    {
+      "id": "lights-out",
+      "enabled": true,
+      "order": 13,
+      "isNew": true,
+      "free": false
+    },
+    {
+      "id": "hidden-char",
+      "enabled": true,
+      "order": 14,
+      "isNew": true,
+      "free": false
+    },
+    {
+      "id": "drop-merge",
+      "enabled": true,
+      "order": 15,
+      "isNew": false,
+      "free": false
+    },
+    {
+      "id": "five-lines",
+      "enabled": true,
+      "order": 16,
+      "isNew": false,
+      "free": false
+    },
+    {
+      "id": "idiom-guess",
+      "enabled": true,
+      "order": 17,
+      "isNew": false,
+      "free": false
+    },
+    {
+      "id": "tree-plant",
+      "enabled": true,
+      "order": 18,
       "isNew": false,
       "free": false
     },
     {
       "id": "mini-sudoku",
       "enabled": true,
-      "order": 11,
+      "order": 19,
       "isNew": false,
       "free": false
     },
     {
       "id": "timed-solitaire",
       "enabled": true,
-      "order": 12,
-      "isNew": true,
+      "order": 20,
+      "isNew": false,
       "free": false
     }
   ]
